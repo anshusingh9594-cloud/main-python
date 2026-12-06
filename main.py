@@ -1,0 +1,10 @@
+import numpy as np
+n = int(input())
+numbers = list(map(int, input().split()))
+values = np.array(numbers)
+print("Maximum:", np.max(values))
+print("Minimum:", np.min(values))
+print("Mean:", np.mean(values))
+print("Items at indices 1, 3, 5, ...:", values[1::2])
+print("After adding 5:", values + 5)
+print(f"Mean to 2 decimal places: {np.mean(values):.2f}")
